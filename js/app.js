@@ -21,19 +21,6 @@ navLinks.querySelectorAll('a').forEach(link => {
     });
 });
 
-// ===== Property card expand/collapse =====
-function toggleProperty(id) {
-    const card = document.getElementById(id);
-    const wasExpanded = card.classList.contains('expanded');
-    card.classList.toggle('expanded');
-
-    // Initialize Swiper when first expanded
-    if (!wasExpanded && !card.swiperInitialized) {
-        initSwiper(card);
-        card.swiperInitialized = true;
-    }
-}
-
 // ===== Swiper initialization =====
 function initSwiper(card) {
     const swiperEl = card.querySelector('.gallery-swiper');
@@ -201,5 +188,8 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 
 // ===== Init =====
 document.addEventListener('DOMContentLoaded', () => {
-    renderComments();
+    // Initialize Swiper for all property cards
+    document.querySelectorAll('.property-card').forEach(card => {
+        initSwiper(card);
+    });
 });
