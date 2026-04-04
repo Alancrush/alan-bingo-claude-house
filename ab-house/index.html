@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AB House - 房东直租 · 义桥东旭府</title>
+
+    <!-- Open Graph for WeChat sharing -->
+    <meta property="og:title" content="AB House - 义桥东旭府精装四房出租">
+    <meta property="og:description" content="房东直租 · 123㎡精装四房 · 高楼层全景视野 · 近滨江 · 3200元/月">
+    <meta property="og:image" content="images/living-room.jpg">
+    <meta property="og:type" content="website">
+    <meta name="description" content="AB House - 杭州萧山义桥东旭府精装四房出租，房东直租，高楼层全景视野，近滨江上班仅20分钟">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-ab">AB</span> House
+            </a>
+            <div class="nav-links">
+                <a href="#listings">房源</a>
+                <a href="#contact">联系</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="菜单">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="images/living-room.jpg" alt="餐厅" loading="eager">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-tagline">AB House</p>
+            <h1>在这里，找到家的感觉</h1>
+            <p class="hero-subtitle">房东直租 · 义桥东旭府 · 高楼层全景 · 可远眺钱塘江</p>
+            <div class="hero-stats">
+                <div class="hero-stat"><span>123</span>㎡</div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat"><span>4房2厅2卫</span></div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat"><span>¥3,200</span>/月</div>
+            </div>
+            <a href="#listings" class="hero-btn">查看房源详情</a>
+        </div>
+        <div class="hero-scroll-hint">
+            <span>向下滑动</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Listings Section -->
+    <section class="section listings" id="listings">
+        <div class="container">
+            <h2 class="section-title">AB's House</h2>
+
+            <!-- Property Card -->
+            <div class="property-card expanded" id="property1">
+                <div class="property-header">
+                    <div class="property-cover">
+                        <img src="images/living-room.jpg" alt="义桥东旭府" loading="lazy">
+                    </div>
+                    <div class="property-summary">
+                        <h3>义桥东旭府 · 精装四房</h3>
+                        <p class="property-address">杭州市萧山区义桥镇东旭府</p>
+                        <div class="property-meta">
+                            <span class="price">¥3,200<small>/月</small></span>
+                            <span class="area">123㎡</span>
+                            <span class="layout">4室2厅2卫</span>
+                        </div>
+                        <div class="property-tags">
+                            <span class="tag">房东直租</span>
+                            <span class="tag">精装修</span>
+                            <span class="tag">高楼层</span>
+                            <span class="tag">近滨江</span>
+                            <span class="tag">全景视野</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Property Detail (expandable) -->
+                <div class="property-detail">
+                    <!-- Photo Gallery -->
+                    <div class="gallery-section">
+                        <h4>实拍图片</h4>
+                        <div class="swiper gallery-swiper">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <img src="images/living-room.jpg" alt="餐厅" loading="lazy">
+                                    <span class="slide-caption">餐厅 · 开放式连接厨房与阳台</span>
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="images/sofa.jpg" alt="客厅" loading="lazy">
+                                    <span class="slide-caption">客厅 · 皮质沙发 · 大阳台落地窗</span>
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="images/kitchen.jpg" alt="厨房" loading="lazy">
+                                    <span class="slide-caption">厨房 · U型台面 · 可远眺钱塘江</span>
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="images/master-bedroom.jpg" alt="主卧" loading="lazy">
+                                    <span class="slide-caption">主卧 · 1.8米大床 · 朝南飘窗</span>
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="images/bedroom2.jpg" alt="次卧" loading="lazy">
+                                    <span class="slide-caption">次卧 · 1.5米床 · 朝南采光好</span>
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="images/study.jpg" alt="书房" loading="lazy">
+                                    <span class="slide-caption">书房 · 转角全景窗 · 升降桌</span>
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="images/bathroom.jpg" alt="卫生间" loading="lazy">
+                                    <span class="slide-caption">卫生间 · 干湿分离</span>
+                                </div>
+                            </div>
+                            <div class="swiper-pagination"></div>
+                            <div class="swiper-button-prev"></div>
+                            <div class="swiper-button-next"></div>
+                        </div>
+                    </div>
+
+                    <!-- Video -->
+                    <div class="video-section">
+                        <h4>视频看房</h4>
+                        <div class="video-wrapper">
+                            <video controls preload="metadata" poster="images/living-room.jpg">
+                                <source src="images/tour.mp4" type="video/mp4">
+                                您的浏览器不支持视频播放
+                            </video>
+                        </div>
+                    </div>
+
+                    <!-- Room Details -->
+                    <div class="room-details">
+                        <h4>房间详情</h4>
+                        <div class="room-grid">
+                            <div class="room-item">
+                                <div class="room-icon">🛋️</div>
+                                <div class="room-info">
+                                    <strong>客厅</strong>
+                                    <p>大理石地砖，皮质沙发，宽敞落地窗+大阳台</p>
+                                </div>
+                            </div>
+                            <div class="room-item">
+                                <div class="room-icon">🍳</div>
+                                <div class="room-info">
+                                    <strong>厨房</strong>
+                                    <p>U型台面，大容量冰箱，燃气灶+油烟机，可远眺钱塘江</p>
+                                </div>
+                            </div>
+                            <div class="room-item">
+                                <div class="room-icon">🛏️</div>
+                                <div class="room-info">
+                                    <strong>主卧</strong>
+                                    <p>1.8米大床，朝南飘窗，木地板，温馨舒适</p>
+                                </div>
+                            </div>
+                            <div class="room-item">
+                                <div class="room-icon">🛌</div>
+                                <div class="room-info">
+                                    <strong>次卧</strong>
+                                    <p>1.5米床，朝南，采光好，飘窗可望山景</p>
+                                </div>
+                            </div>
+                            <div class="room-item">
+                                <div class="room-icon">🧒</div>
+                                <div class="room-info">
+                                    <strong>儿童房</strong>
+                                    <p>朝北视野好</p>
+                                </div>
+                            </div>
+                            <div class="room-item">
+                                <div class="room-icon">💻</div>
+                                <div class="room-info">
+                                    <strong>书房（开放式）</strong>
+                                    <p>转角双窗全景视野，升降桌+人体工学椅，居家办公绝佳</p>
+                                </div>
+                            </div>
+                            <div class="room-item">
+                                <div class="room-icon">🚿</div>
+                                <div class="room-info">
+                                    <strong>卫生间</strong>
+                                    <p>干湿分离淋浴房，浴室柜+镜柜，干净整洁</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Highlights -->
+                    <div class="highlights">
+                        <h4>房源亮点</h4>
+                        <ul>
+                            <li>高楼层视野开阔，远山城景尽收眼底</li>
+                            <li>可远眺钱塘江、东方文化园</li>
+                            <li>精装修全配，拎包即住</li>
+                            <li>距滨江上班仅20分钟车程</li>
+                            <li>小区环境优美，物业管理完善</li>
+                            <li>房东直租，无中介费</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title">联系咨询</h2>
+            <p class="contact-subtitle">有任何问题欢迎随时联系，我们会尽快回复您 🏠</p>
+            <div class="contact-center">
+                <div class="wechat-card-warm">
+                    <div class="wechat-deco">
+                        <span class="wechat-icon-wrap">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                                <path d="M9.5 4C5.36 4 2 6.91 2 10.5c0 1.98 1.01 3.75 2.6 4.97L4 18l2.7-1.35A8.27 8.27 0 0 0 9.5 17c.34 0 .68-.02 1.01-.06A5.98 5.98 0 0 1 10 14.5C10 11.46 12.91 9 16.5 9c.35 0 .7.02 1.04.06C16.8 6.2 13.46 4 9.5 4Z" fill="#07C160" opacity=".8"/>
+                                <path d="M22 14.5c0-2.76-2.69-5-6-5s-6 2.24-6 5 2.69 5 6 5c.86 0 1.68-.16 2.42-.44L21 20l-.52-2.08A4.9 4.9 0 0 0 22 14.5Z" fill="#07C160"/>
+                            </svg>
+                        </span>
+                        <span class="wechat-label-top">微信扫码咨询</span>
+                    </div>
+                    <div class="qr-frame">
+                        <img src="images/微信好友添加.png" alt="微信二维码" class="qr-image-warm">
+                    </div>
+                    <p class="qr-tip">长按或扫描二维码</p>
+                    <div class="contact-owner">
+                        <span class="owner-dot"></span>
+                        <span>房东直联 · Alan Wang</span>
+                    </div>
+                    <p class="contact-promise">无中介 · 即时响应 · 随时看房</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-brand">AB House · Alan & Bingo</p>
+            <p class="footer-copy">&copy; 2026 AB House. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+        <img src="" alt="" id="lightboxImg">
+        <button class="lightbox-close" aria-label="关闭">&times;</button>
+    </div>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
